@@ -1,0 +1,10 @@
+.first{
+background-color: black;
+color: white;
+}
+.sec{
+background-color: hsl(60, 100%, 50%);
+}
+.common{
+font-size:20px;
+}

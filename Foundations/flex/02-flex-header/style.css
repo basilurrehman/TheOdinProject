@@ -1,0 +1,66 @@
+*{
+  border: 1px solid green;
+}
+.header  {
+  font-family: monospace;
+  padding:8px;
+  background: papayawhip;
+  display: flex;
+  justify-content:space-between;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  /* gap: 2px; */
+  /* align-items: center; */ 
+  /* align-content: center; */
+  /* justify-items: center; */
+}
+.header div{
+  /* flex: 1 1 auto; */
+}
+.logo {
+  font-size: 48px;
+  font-weight: 900;
+  color: tomato;
+  background: white;
+  padding: 4px 32px;
+  /* flex: initial; 0 1 auto */
+  /* flex: auto; 1 1 auto */
+  /* flex: 1 1 0%; */
+  /* flex-grow: 0; */
+  /* flex-shrink:2; */
+  /* flex-basis: 0px; */
+  /* align-self: center; */
+  order:0;
+  /* align-self:flex-end; */
+}
+
+ul {
+  /* this removes the dots on the list items*/
+  list-style-type: none;
+  margin:0;
+  padding:0;
+  gap:5px;
+  display:flex;
+  flex-wrap: wrap;
+  /* justify-content: space-evenly; */
+
+  /* flex:1; */
+  /* https://internetingishard.netlify.app/html-and-css/flexbox/index.html */
+  /* margin-left: auto; */
+}
+
+a {
+  font-size: 22px;
+  background: white;
+  padding: 8px;
+  /* this removes the line under the links */
+  text-decoration: none;
+  flex-basis: 0;
+}
+/* shrink only ends up being applied if the size of all flex items is larger than their parent container. */
+/* 
+  THEORY MORE IMP HERE IN FLEXBOXES RATHER THAN PRACTICAL
+  CHEATSHEET: https://flexbox.malven.co/
+  
+*/

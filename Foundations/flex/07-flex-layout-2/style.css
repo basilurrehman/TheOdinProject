@@ -1,0 +1,64 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  height: 72px;
+  background: darkmagenta;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 25px;
+  font-size: 40px;
+  font-weight: bolder;
+}
+
+.footer {
+  height: 72px;
+  background: #eee;
+  color: darkmagenta;
+  text-align: center;
+  line-height: 72px;
+}
+
+.sidebar {
+  min-width: 300px;
+  background: royalblue;
+  box-sizing: border-box;
+}
+li, a{
+  list-style: none;
+  text-decoration: none;
+  color:white;
+}
+ul{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px  5%;
+  padding: 10px 10px;
+}
+
+.card {
+  /* flex: 1 1 50%;    */
+  min-width: 300px; /* ensures they drop to one per row when space is tight */
+  max-width: 40%;
+  height: 200px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.content{
+  display: flex;
+  flex:1;
+}

@@ -1,0 +1,19 @@
+.oddnum{
+    font-family: Verdan, 'DejaVu Sans', sans-serif;
+    background-color: rgb(255, 194, 204);
+}
+
+#num2{
+    color:hsl(240, 100%, 50%);
+    font-size:36px;
+}
+
+.oddnum#num3{
+    font-size: 24px;
+}
+
+#num4{
+    background-color: aquamarine;
+    font-size: 24px;
+    font-weight: bold;
+}

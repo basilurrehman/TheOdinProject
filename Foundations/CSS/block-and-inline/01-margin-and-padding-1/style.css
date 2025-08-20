@@ -1,0 +1,51 @@
+/* NOTES FOR BOX MODEL */
+/* 
+Standard vs alt box model
+auto and centering
+Each of the margin properties can also accept a value of auto. A value of auto basically tells the browser to define the margin for you. In most cases, a value of auto will be equivalent to a value of 0 (which is the initial value for each margin property) or else whatever space is available on that side of the element. However, auto is handy for horizontal centering:
+
+.container {
+  width: 980px;
+  margin: 0 auto;
+}
+In this example, two things are done to center this element horizontally within the available space:
+
+The element is given a specified width
+The left and right margins are set to auto
+Without the specified width, the auto values would essentially have no effect, setting the left and right margins to 0 or else to whatever is the available space inside the parent element.
+
+It should also be pointed out that auto is useful only for horizontal centering, and so using auto for top and bottom margins will not center an element vertically, which can be confusing for beginners.
+*/
+
+body {
+  border: 3px solid green;
+  max-width: 600px;
+  margin: auto;
+}
+
+.one {
+  background: pink;
+  border: 3px solid blue;
+  /* CHANGE ME */
+  margin: 12px;
+  width: 80%;
+
+}
+
+.two {
+  background: lightblue;
+  border: 3px solid purple;
+  /* CHANGE ME */
+  margin-bottom: 48px;
+}
+
+.three {
+  background: peachpuff;
+  border: 3px solid brown;
+  width: 200px;
+  /* CHANGE ME */
+  margin-left: auto;
+}
+.one,.three{
+  padding:30px;
+}

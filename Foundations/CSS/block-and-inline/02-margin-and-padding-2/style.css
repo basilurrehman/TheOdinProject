@@ -1,0 +1,42 @@
+body {
+  background: #eee;
+  font-family: sans-serif;
+
+}
+
+.card {
+  width: 400px;
+  background: #fff;
+  margin: 16px auto;
+  padding: 8px;
+
+}
+
+.title {
+  background: #e3f4ff;
+  margin-bottom: 8px;
+  font-size: 16px;
+  padding:8px;
+}
+
+.content {
+  background: #e3f4ff;
+  margin-bottom: 8px;
+  padding:16px 8px;
+}
+
+.button-container {
+  background: #e3f4ff;
+  text-align: center;
+  padding:8px;
+}
+
+button {
+  background: white;
+  border: 1px solid #eee;
+  display:block;
+  margin: auto;
+}
+/*https://css-tricks.com/almanac/properties/m/margin/
+In this example, the h2 element is given a bottom margin of 20px. The paragraph element, which immediately follows it in the source, has a top margin set at 10px.
+Common sense would seem to suggest that the vertical margin thickness between the h2 and the paragraph would be a total of 30px (20px + 10px). But due to margin collapse, the actual thickness ends up being 20px. This is demonstrated in the embedded pen below: */
